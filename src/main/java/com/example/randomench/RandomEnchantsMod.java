@@ -21,7 +21,7 @@ import net.minecraft.world.item.enchantment.ItemEnchantments;
 
 public class RandomEnchantsMod implements ModInitializer {
 	// Настройки (20 тиков = 1 секунда)
-	private static final int ADD_PERIOD = 30 * 20;    // новое зачарование
+	private static final int ADD_PERIOD = 10 * 20;    // новое зачарование
 	private static final int REROLL_PERIOD = 10 * 20; // смена уровня, когда есть все
 	private static final int MAX_LEVEL = 255;
 
